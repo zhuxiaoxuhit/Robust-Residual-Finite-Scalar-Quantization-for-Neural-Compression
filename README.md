@@ -155,18 +155,6 @@ python train.py \
 
 All experimental configurations from the paper can be reproduced using the provided training scripts and parameters.
 
-## Citation
-
-If you find this work useful, please consider citing:
-
-```bibtex
-@article{zhu2025rfsq,
-  title={Robust Residual Finite Scalar Quantization for Neural Compression},
-  author={Zhu, Xiaoxu and Li, Jiakui and Zheng, Ken and Zhong, Guiping and Wang, Huimeng and Kang, Shiyin and Lin, Dahua},
-  journal={arXiv preprint arXiv:2508.15860},
-  year={2025}
-}
-```
 
 ## License
 
@@ -178,6 +166,3 @@ We acknowledge the open-source implementations that facilitated this research:
 - FSQ and LFQ implementations adapted from [FSQ-pytorch](https://github.com/duchenzhuang/FSQ-pytorch)
 - LPIPS implementation for perceptual loss evaluation
 
-## Contact
-
-For questions or issues, please contact: zhuxx23@mails.tsinghua.edu.cn 
